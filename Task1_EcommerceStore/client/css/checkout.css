@@ -1,0 +1,111 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#f5f7fb;
+}
+
+header{
+    background:white;
+    padding:20px 8%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    box-shadow:0 5px 15px rgba(0,0,0,.08);
+}
+
+header h1{
+    color:#2563eb;
+}
+
+header a{
+    text-decoration:none;
+    color:#2563eb;
+    font-weight:600;
+}
+
+.checkout-container{
+    width:90%;
+    margin:40px auto;
+    display:grid;
+    grid-template-columns:2fr 1fr;
+    gap:30px;
+}
+
+.billing,
+.summary{
+    background:white;
+    padding:30px;
+    border-radius:15px;
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+}
+
+.billing h2,
+.summary h2{
+    margin-bottom:20px;
+    color:#2563eb;
+}
+
+.billing input,
+.billing textarea,
+.billing select{
+    width:100%;
+    padding:15px;
+    margin-bottom:18px;
+    border:1px solid #ddd;
+    border-radius:10px;
+    font-size:15px;
+    outline:none;
+}
+
+.billing textarea{
+    resize:none;
+    height:120px;
+}
+
+.billing input:focus,
+.billing textarea:focus,
+.billing select:focus{
+    border-color:#2563eb;
+}
+
+#placeOrder{
+    width:100%;
+    padding:15px;
+    border:none;
+    border-radius:10px;
+    background:linear-gradient(90deg,#2563eb,#4f46e5);
+    color:white;
+    font-size:18px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+#placeOrder:hover{
+    transform:translateY(-3px);
+}
+
+.row{
+    display:flex;
+    justify-content:space-between;
+    margin:18px 0;
+}
+
+.total{
+    font-size:22px;
+    font-weight:bold;
+    border-top:1px solid #ddd;
+    padding-top:20px;
+}
+
+@media(max-width:900px){
+
+.checkout-container{
+    grid-template-columns:1fr;
+}
+
+}

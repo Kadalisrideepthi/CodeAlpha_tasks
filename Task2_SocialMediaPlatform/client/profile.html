@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Edit Profile</title>
+
+    <link rel="stylesheet" href="css/profile.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>Edit Profile</h1>
+
+    <input type="file" id="profilePic" accept="image/*">
+
+    <img id="preview" style="display:none;width:150px;border-radius:50%;margin:20px 0;">
+
+    <textarea
+        id="bio"
+        placeholder="Write your bio..."
+    ></textarea>
+
+    <input
+        type="text"
+        id="location"
+        placeholder="Location">
+
+    <input
+        type="text"
+        id="website"
+        placeholder="Website">
+
+    <button onclick="saveProfile()">
+        Save Profile
+    </button>
+
+</div>
+
+<script src="js/profile.js"></script>
+
+</body>
+</html>

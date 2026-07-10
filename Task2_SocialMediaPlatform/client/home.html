@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Social Hub</title>
+
+    <link rel="stylesheet" href="css/home.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+
+    <nav>
+
+        <div class="logo">
+
+            <i class="fa-solid fa-comments"></i>
+
+            <h2>Social Hub</h2>
+
+        </div>
+
+        <div class="right-nav">
+
+            <button id="themeBtn">
+                🌙
+            </button>
+
+            <button id="logoutBtn">
+                <i class="fa-solid fa-right-from-bracket"></i>
+                Logout
+            </button>
+
+        </div>
+
+    </nav>
+
+    <!-- Main Container -->
+
+    <div class="container">
+
+        <!-- Left Sidebar -->
+
+        <aside class="left">
+
+            <div class="profile-card">
+
+                <div class="avatar" id="avatar">
+                    R
+                </div>
+
+                <h3 id="username"></h3>
+
+                <p>Welcome Back 👋</p>
+
+                <div class="stats">
+
+                    <div class="stat">
+                        <h2 id="totalPosts">0</h2>
+                        <p>Posts</p>
+                    </div>
+                    
+                    <div class="stat">
+                        <h2 id="totalLikes">0</h2>
+                        <p>Likes</p>
+                    </div>
+
+                    <div class="stat">
+                        <h2 id="totalComments">0</h2>
+                        <p>Comments</p>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </aside>
+
+        <!-- Feed -->
+
+        <main class="feed">
+
+            <div class="search-box">
+
+                <input
+                    type="text"
+                    id="searchInput"
+                    placeholder="🔍 Search users..."
+                    onkeyup="searchPosts()"
+                >
+
+            </div>
+
+            <div class="create-post">
+
+                <h3>Create a Post</h3>
+
+                <textarea
+                    id="content"
+                    placeholder="What's on your mind?">
+                </textarea>
+
+                <input
+                    type="file"
+                    id="image"
+                    accept="image/*">
+
+                <img
+                    id="imagePreview"
+                    src=""
+                    style="display:none;"
+                    class="preview-image">
+
+                <button onclick="createPost()">
+                    <i class="fa-solid fa-paper-plane"></i>
+                    Post
+                </button>
+
+            </div>
+
+            <div id="posts">
+
+                <!-- Posts will appear here -->
+
+            </div>
+
+        </main>
+
+    </div>
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/toastify-js/src/toastify.min.css">
+
+    <script src="https://cdn.jsdelivr.net/npm/toastify-js"></script>
+
+    <script src="js/home.js"></script>
+
+</body>
+
+</html>

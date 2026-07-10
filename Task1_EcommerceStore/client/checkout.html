@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Checkout | ShopEase</title>
+
+<link rel="stylesheet" href="css/checkout.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+</head>
+
+<body>
+
+<header>
+
+<h1>🛍 Checkout</h1>
+
+<a href="cart.html">← Back to Cart</a>
+
+</header>
+
+<div class="checkout-container">
+
+<div class="billing">
+
+<h2>Shipping Details</h2>
+
+<input type="text" placeholder="Full Name">
+
+<input type="email" placeholder="Email">
+
+<input type="text" placeholder="Phone Number">
+
+<textarea placeholder="Delivery Address"></textarea>
+
+<select>
+<option>Cash on Delivery</option>
+<option>UPI</option>
+<option>Credit / Debit Card</option>
+</select>
+
+<button id="placeOrder">Place Order</button>
+
+</div>
+
+<div class="summary">
+
+<h2>Order Summary</h2>
+
+<div class="row">
+<span>Items</span>
+<span id="items">0</span>
+</div>
+
+<div class="row">
+<span>Delivery</span>
+<span>FREE</span>
+</div>
+
+<div class="row total">
+<span>Total</span>
+<span>₹ <span id="total">0</span></span>
+</div>
+
+</div>
+
+</div>
+
+<footer>
+    <h3>ShopEase</h3>
+    <p>Your One-Stop Online Shopping Destination</p>
+
+    <p>Email: support@shopease.com</p>
+    <p>Phone: +91 98765 43210</p>
+
+    <p>&copy; 2026 ShopEase. All Rights Reserved.</p>
+</footer>
+
+<script src="js/checkout.js"></script>
+
+</body>
+</html>

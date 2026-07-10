@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShopEase</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <!-- Icons -->
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+</head>
+
+<body>
+
+<header>
+
+    <div class="logo">
+        <i class="fa-solid fa-bag-shopping"></i>
+        <span>ShopEase</span>
+    </div>
+
+    <div class="search-box">
+        <input type="text" id="searchInput" placeholder="Search products...">
+    </div>
+
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">Products</a>
+        <a href="#">Categories</a>
+        <a href="#">Contact</a>
+    </nav>
+
+    <a class="icons">
+        <a href="wishlist.html">
+            <i class="fa-solid fa-heart"></i>
+        </a>
+
+        <a href="cart.html" class="cart-icon">
+            <i class="fa-solid fa-cart-shopping"></i>
+            <span id="cart-count">0</span>
+        </a>
+
+        <i class="fa-solid fa-moon" id="themeBtn"></i>
+
+        <div class="user-section">
+            <i class="fa-solid fa-user"></i>
+            <span id="username"></span>
+            <button id="logoutBtn">Logout</button>
+        </div>
+        
+    </a>
+
+</header>
+
+
+<section class="hero">
+
+<div class="hero-text">
+
+<p>Welcome to ShopEase – Your One-Stop Online Shopping Destination!</p>
+
+<p>Discover amazing products with unbelievable prices.</p>
+
+<button>Shop Now</button>
+
+</div>
+
+<div class="hero-image">
+
+<img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=600" alt="Hero">
+
+</div>
+
+</section>
+
+
+<section class="products">
+
+<h2>Featured Products</h2>
+
+<div class="product-grid">
+
+<!-- Nike Shoes -->
+<div class="card">
+<img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=500">
+<h3>Nike Shoes</h3>
+<p>₹4,999</p>
+<button class="wishlist-btn">
+    <i class="fa-solid fa-heart"></i> Wishlist
+</button>
+<button class="cart-btn">Add to Cart</button>
+</div>
+
+<!-- Laptop -->
+<div class="card">
+<img src="https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=500" alt="Laptop">
+<h3>Laptop</h3>
+<p>₹59,999</p>
+<button class="wishlist-btn">
+    <i class="fa-solid fa-heart"></i> Wishlist
+</button>
+<button class="cart-btn">Add to Cart</button>
+</div>
+
+<!-- Headphones -->
+<div class="card">
+<img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=500">
+<h3>Headphones</h3>
+<p>₹2,999</p>
+<button class="wishlist-btn">
+    <i class="fa-solid fa-heart"></i> Wishlist
+</button>
+
+<button class="cart-btn">Add to Cart</button>
+</div>
+
+<!-- smart watch -->
+<div class="card">
+<img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=500">
+<h3>Smart Watch</h3>
+<p>₹6,999</p>
+<button class="cart-btn">Add to Cart</button>
+</div>
+
+<!-- camera -->
+<div class="card">
+<img src="https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f?w=500">
+<h3>Camera</h3>
+<p>₹45,999</p>
+<button class="wishlist-btn">
+    <i class="fa-solid fa-heart"></i> Wishlist
+</button>
+
+<button class="cart-btn">Add to Cart</button>
+</div>
+
+<!-- gaming mouse -->
+<div class="card">
+<img src="https://images.unsplash.com/photo-1527814050087-3793815479db?w=500" alt="Gaming Mouse">
+<h3>Gaming Mouse</h3>
+<p>₹1,499</p>
+<button class="wishlist-btn">
+    <i class="fa-solid fa-heart"></i> Wishlist
+</button>
+
+<button class="cart-btn">Add to Cart</button>
+</div>
+
+</div>
+
+</section>
+
+<footer>
+    <h3>ShopEase</h3>
+    <p>Your One-Stop Online Shopping Destination</p>
+
+    <p>Email: support@shopease.com</p>
+    <p>Phone: +91 98765 43210</p>
+
+    <p>&copy; 2026 ShopEase. All Rights Reserved.</p>
+</footer>
+
+<script src="js/script.js"></script>
+<script src="js/wishlist.js"></script>
+
+</body>
+</html>

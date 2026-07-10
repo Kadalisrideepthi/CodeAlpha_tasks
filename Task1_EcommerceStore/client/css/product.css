@@ -1,0 +1,129 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#f5f7fb;
+}
+
+header{
+    background:white;
+    padding:20px 8%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    box-shadow:0 5px 15px rgba(0,0,0,.08);
+}
+
+header h1{
+    color:#2563eb;
+}
+
+header a{
+    text-decoration:none;
+    color:#2563eb;
+    font-weight:600;
+}
+
+.product-container{
+    width:90%;
+    margin:50px auto;
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:50px;
+    align-items:center;
+}
+
+.product-image{
+    background:white;
+    padding:30px;
+    border-radius:20px;
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+    text-align:center;
+}
+
+.product-image img{
+    width:100%;
+    max-width:450px;
+    transition:.4s;
+}
+
+.product-image img:hover{
+    transform:scale(1.08);
+}
+
+.product-info{
+    background:white;
+    padding:35px;
+    border-radius:20px;
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+}
+
+.product-info h2{
+    font-size:32px;
+    margin-bottom:15px;
+}
+
+.rating{
+    color:#f59e0b;
+    font-size:18px;
+    margin-bottom:15px;
+}
+
+.product-info h3{
+    color:#2563eb;
+    font-size:30px;
+    margin-bottom:20px;
+}
+
+.product-info p{
+    line-height:1.8;
+    color:#555;
+    margin-bottom:30px;
+}
+
+.buttons{
+    display:flex;
+    gap:20px;
+}
+
+.cart-btn,
+.buy-btn{
+    flex:1;
+    padding:15px;
+    border:none;
+    border-radius:10px;
+    font-size:17px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.cart-btn{
+    background:#2563eb;
+    color:white;
+}
+
+.buy-btn{
+    background:#16a34a;
+    color:white;
+}
+
+.cart-btn:hover,
+.buy-btn:hover{
+    transform:translateY(-3px);
+}
+
+@media(max-width:900px){
+
+.product-container{
+    grid-template-columns:1fr;
+}
+
+.buttons{
+    flex-direction:column;
+}
+
+}
