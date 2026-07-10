@@ -1,4 +1,4 @@
-# Social Hub - MERN Stack Social Media Platform
+# Social Hub - Social Media Platform
 
 ## 📌 Project Overview
 Social Hub is a full-stack social media platform where users can register, log in, create posts, upload images, like posts, comment, edit and delete their own posts, and manage their profile.
